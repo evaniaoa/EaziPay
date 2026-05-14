@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Essentials Store | EaziPay</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Landing Page -->
+        <div id="landingPage" class="page active">
+            <div class="landing-container">
+                <!-- Left Side - Branding -->
+                <div class="landing-left">
+                    <div class="landing-branding">
+                        <div class="logo-large">
+                            <svg width="100" height="100" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="landingLogoGradient" x1="16" y1="20" x2="104" y2="98" gradientUnits="userSpaceOnUse">
+                                        <stop offset="0" stop-color="#ffffff"/>
+                                        <stop offset="1" stop-color="#bcd8ff"/>
+                                    </linearGradient>
+                                    <linearGradient id="landingPulseGradient" x1="70" y1="64" x2="98" y2="92" gradientUnits="userSpaceOnUse">
+                                        <stop offset="0" stop-color="#ffffff"/>
+                                        <stop offset="1" stop-color="#93c5fd"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect x="16" y="26" width="88" height="68" rx="16" stroke="url(#landingLogoGradient)" stroke-width="3" fill="none"/>
+                                <path d="M16 44h88" stroke="url(#landingLogoGradient)" stroke-width="3" opacity="0.95"/>
+                                <rect x="26" y="55" width="18" height="13" rx="2.5" fill="url(#landingLogoGradient)" opacity="0.9"/>
+                                <path d="M52 58h23" stroke="url(#landingLogoGradient)" stroke-width="6" stroke-linecap="round"/>
+                                <path d="M52 70h16" stroke="url(#landingLogoGradient)" stroke-width="6" stroke-linecap="round"/>
+                                <path d="M52 82h23" stroke="url(#landingLogoGradient)" stroke-width="6" stroke-linecap="round"/>
+                                <circle cx="86" cy="76" r="13" fill="url(#landingPulseGradient)"/>
+                                <path d="M80 76h12" stroke="#1e3a8a" stroke-width="2.6" stroke-linecap="round"/>
+                                <path d="M88 70l6 6-6 6" stroke="#1e3a8a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M74 63c3-3 7-5 12-5" stroke="url(#landingLogoGradient)" stroke-width="2.2" stroke-linecap="round" opacity="0.85"/>
+                                <path d="M72 59c4-4 9-7 16-7" stroke="url(#landingLogoGradient)" stroke-width="1.8" stroke-linecap="round" opacity="0.7"/>
+                            </svg>
+                        </div>
+                        <h1 class="landing-brand-title">EaziPay</h1>
+                        <p class="landing-brand-desc">Payment Solutions</p>
+                        <div class="brand-divider"></div>
+                        <p class="landing-tagline">Simple. Fast. Secure.</p>
+                    </div>
+                </div>
+
+                <!-- Right Side - Content -->
+                <div class="landing-right">
+                    <div class="landing-content">
+                        <div class="content-header">
+                            <h2>Welcome to EaziPay</h2>
+                            <p>The future of retail checkout solutions</p>
+                        </div>
+                        
+                        <div class="features-section">
+                            <div class="features-grid">
+                                <div class="feature-card">
+                                    <div class="feature-icon">
+                                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path>
+                                            <polyline points="13 2 13 9 20 9"></polyline>
+                                        </svg>
+                                    </div>
+                                    <h3>Lightning Fast</h3>
+                                    <p>Process transactions in seconds with our optimized system</p>
+                                </div>
+                                <div class="feature-card">
+                                    <div class="feature-icon">
+                                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                        </svg>
+                                    </div>
+                                    <h3>Reliable & Secure</h3>
+                                    <p>Enterprise-grade security for all your transactions</p>
+                                </div>
+                                <div class="feature-card">
+                                    <div class="feature-icon">
+                                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M21.5 2v6h-6M2.5 22v-6h6M2 11.5a10 10 0 0 1 18.8-4.3M22 12.5a10 10 0 0 1-18.8 4.2"></path>
+                                        </svg>
+                                    </div>
+                                    <h3>Simple & Easy</h3>
+                                    <p>Intuitive interface that anyone can use instantly</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="landing-cta">
+                            <button id="loginBtn" class="btn btn-primary btn-large">Get Started Now</button>
+                            <p class="cta-hint">Sign in to your account to continue</p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Login Page -->
+        <div id="loginPage" class="page">
+            <div class="login-container">
+                <div class="login-card">
+                    <button id="backBtn" class="back-btn" title="Back to home">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 12H5M12 19l-7-7 7-7"/>
+                        </svg>
+                    </button>
+                    <div class="login-header">
+                        <div class="logo">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="4.5" y="8" width="39" height="31" rx="7" stroke="#1f5aa6" stroke-width="2" fill="none"/>
+                                <path d="M4.5 16h39" stroke="#1f5aa6" stroke-width="2" opacity="0.85"/>
+                                <rect x="9.5" y="21" width="7.5" height="5.5" rx="1.3" fill="#1f5aa6" opacity="0.9"/>
+                                <path d="M20.5 23h9.5" stroke="#1f5aa6" stroke-width="2.4" stroke-linecap="round"/>
+                                <path d="M20.5 29h7" stroke="#1f5aa6" stroke-width="2.4" stroke-linecap="round"/>
+                                <path d="M20.5 35h9.5" stroke="#1f5aa6" stroke-width="2.4" stroke-linecap="round"/>
+                                <circle cx="34.5" cy="31" r="5.5" fill="#dbeafe"/>
+                                <path d="M31.8 31h5.4" stroke="#1e3a8a" stroke-width="1.4" stroke-linecap="round"/>
+                                <path d="M35.4 28.3l2.7 2.7-2.7 2.7" stroke="#1e3a8a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h1>EaziPay</h1>
+                        <p>Sign In to Your Account</p>
+                    </div>
+                    <form id="loginForm" class="login-form">
+                        <div class="form-group">
+                            <label for="loginUsername">Username</label>
+                            <input type="text" id="loginUsername" placeholder="Enter username" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="loginPassword">Password</label>
+                            <input type="password" id="loginPassword" placeholder="Enter password" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="loginRole">Role</label>
+                            <select id="loginRole" class="role-select" required>
+                                <option value="">Select your role</option>
+                                <option value="admin">Administrator</option>
+                                <option value="manager">Manager</option>
+                                <option value="cashier">Cashier</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-primary">Sign In</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dashboard (Main Layout) -->
+        <div id="dashboardPage" class="page">
+            <!-- Sidebar Navigation -->
+            <aside class="sidebar">
+                <div class="sidebar-header">
+                    <div class="sidebar-logo">
+                        <svg width="32" height="32" viewBox="0 0 120 120" fill="none">
+                            <defs>
+                                <linearGradient id="sidebarLogoGradient" x1="16" y1="20" x2="104" y2="98" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0" stop-color="#ffffff"/>
+                                    <stop offset="1" stop-color="#bfdbfe"/>
+                                </linearGradient>
+                                <linearGradient id="sidebarPulseGradient" x1="70" y1="64" x2="98" y2="92" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0" stop-color="#ffffff"/>
+                                    <stop offset="1" stop-color="#93c5fd"/>
+                                </linearGradient>
+                            </defs>
+                            <rect x="16" y="26" width="88" height="68" rx="16" stroke="url(#sidebarLogoGradient)" stroke-width="3" fill="none"/>
+                            <path d="M16 44h88" stroke="url(#sidebarLogoGradient)" stroke-width="3" opacity="0.95"/>
+                            <rect x="26" y="55" width="18" height="13" rx="2.5" fill="url(#sidebarLogoGradient)" opacity="0.9"/>
+                            <path d="M52 58h23" stroke="url(#sidebarLogoGradient)" stroke-width="6" stroke-linecap="round"/>
+                            <path d="M52 70h16" stroke="url(#sidebarLogoGradient)" stroke-width="6" stroke-linecap="round"/>
+                            <path d="M52 82h23" stroke="url(#sidebarLogoGradient)" stroke-width="6" stroke-linecap="round"/>
+                            <circle cx="86" cy="76" r="13" fill="url(#sidebarPulseGradient)"/>
+                            <path d="M80 76h12" stroke="#1e3a8a" stroke-width="2.6" stroke-linecap="round"/>
+                            <path d="M88 70l6 6-6 6" stroke="#1e3a8a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M74 63c3-3 7-5 12-5" stroke="url(#sidebarLogoGradient)" stroke-width="2.2" stroke-linecap="round" opacity="0.85"/>
+                            <path d="M72 59c4-4 9-7 16-7" stroke="url(#sidebarLogoGradient)" stroke-width="1.8" stroke-linecap="round" opacity="0.7"/>
+                        </svg>
+                    </div>
+                    <h2>EaziPay</h2>
+                </div>
+
+                <nav class="sidebar-menu">
+                    <a href="#" class="menu-item active" data-page="sales">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                            <path d="M9 11h6M9 15h6M7 9v6M17 9v6"/>
+                        </svg>
+                        <span>POS Checkout</span>
+                    </a>
+                    <a href="#" class="menu-item" data-page="products">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M6 2h12v8H6V2zM3 12h18v8H3v-8z"/>
+                            <circle cx="12" cy="16" r="1"/>
+                        </svg>
+                        <span>Products</span>
+                    </a>
+                    <a href="#" class="menu-item" data-page="customers">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                        <span>Customers</span>
+                    </a>
+                    <a href="#" class="menu-item" data-page="reports">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                            <path d="M7 12l2.5-4L13 14l2.5-1.5L19 10"/>
+                        </svg>
+                        <span>Reports</span>
+                    </a>
+                    <a href="#" class="menu-item" data-page="settings">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <circle cx="12" cy="12" r="3"/>
+                            <path d="M12 1v6m0 6v6M4.22 4.22l4.24 4.24m5.08 5.08l4.24 4.24M1 12h6m6 0h6m-15.78 7.78l4.24-4.24m5.08-5.08l4.24-4.24"/>
+                        </svg>
+                        <span>Settings</span>
+                    </a>
+                </nav>
+
+                <div class="sidebar-footer">
+                    <button id="logoutBtn" class="btn btn-logout">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>
+                        </svg>
+                        <span>Logout</span>
+                    </button>
+                </div>
+            </aside>
+
+            <!-- Main Content -->
+            <main class="main-content">
+                <!-- Header -->
+                <header class="top-header">
+                    <div class="header-left">
+                        <button type="button" id="sidebarToggleBtn" class="sidebar-toggle-btn" aria-label="Toggle sidebar" title="Toggle sidebar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M4 6h16M4 12h16M4 18h16"/>
+                            </svg>
+                        </button>
+                        <h1 id="pageTitle">Point of Sale</h1>
+                        <p id="pageSubtitle">Manage your transactions</p>
+                    </div>
+                    <div class="header-right">
+                        <div class="user-info">
+                            <div class="user-avatar">
+                                <span id="userInitials">AD</span>
+                            </div>
+                            <div class="user-details">
+                                <p id="userName">Admin</p>
+                                <p id="userRole">Administrator</p>
+                            </div>
+                        </div>
+                        <div class="date-time">
+                            <p id="currentDateTime"></p>
+                        </div>
+                    </div>
+                </header>
+
+                <!-- Pages Container -->
+                <div class="pages-container">
+                    <!-- Sales/Checkout Page -->
+                    <div id="salesContent" class="content-section active">
+                        <div class="pos-layout">
+                            <section class="pos-products-panel">
+                                <div class="pos-toolbar">
+                                    <input type="text" id="posProductSearch" placeholder="Search products by name, barcode, or category..." class="search-input">
+                                    <input type="text" id="barcodeInput" placeholder="Scan barcode" class="barcode-input pos-barcode-input">
+                                </div>
+                                <div id="posCategoryChips" class="pos-category-chips"></div>
+                                <div id="posProductsGrid" class="pos-products-grid"></div>
+                            </section>
+
+                            <aside class="pos-cart-panel">
+                                <div class="pos-cart-header">
+                                    <h2>Cart</h2>
+                                    <span id="itemCount">0</span>
+                                </div>
+
+                                <div class="pos-cart-items-container">
+                                    <div id="posCartItems" class="pos-cart-items-list"></div>
+                                    <div id="emptyCartMessage" class="empty-message">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                            <circle cx="9" cy="21" r="1"/>
+                                            <circle cx="20" cy="21" r="1"/>
+                                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                                        </svg>
+                                        <p>Your cart is empty</p>
+                                    </div>
+                                </div>
+
+                                <div class="cart-summary">
+                                    <div class="summary-row">
+                                        <span>Subtotal:</span>
+                                        <span id="subtotal">GH₵0.00</span>
+                                    </div>
+                                    <div class="summary-row">
+                                        <span>Tax (15%):</span>
+                                        <span id="taxAmount">GH₵0.00</span>
+                                    </div>
+                                    <div class="summary-row">
+                                        <span>Discount:</span>
+                                        <input type="number" id="discountInput" placeholder="0.00" min="0" class="discount-input">
+                                    </div>
+                                    <div class="summary-row total">
+                                        <span>Total:</span>
+                                        <span id="totalAmount">GH₵0.00</span>
+                                    </div>
+                                </div>
+
+                                <div class="checkout-card compact">
+                                    <div class="form-group">
+                                        <label>Customer</label>
+                                        <div class="customer-selector">
+                                            <select id="customerSelect" class="form-control">
+                                                <option value="">Walk-in Customer</option>
+                                            </select>
+                                            <button type="button" id="addCustomerBtn" class="btn btn-secondary">+ New</button>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label>Payment Method</label>
+                                        <select id="paymentMethod" class="form-control">
+                                            <option value="cash">Cash</option>
+                                            <option value="card">Card</option>
+                                            <option value="mobile_money">Mobile Money</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="payment-details">
+                                        <div class="detail-row">
+                                            <span>Subtotal:</span>
+                                            <span id="checkoutSubtotal">GH₵0.00</span>
+                                        </div>
+                                        <div class="detail-row">
+                                            <span>Tax:</span>
+                                            <span id="checkoutTax">GH₵0.00</span>
+                                        </div>
+                                        <div class="detail-row highlight">
+                                            <span>Total:</span>
+                                            <span id="checkoutTotal">GH₵0.00</span>
+                                        </div>
+                                        <div class="detail-row">
+                                            <span>Amount Paid:</span>
+                                            <input type="number" id="amountPaid" placeholder="0.00" min="0" class="amount-input">
+                                        </div>
+                                        <div class="detail-row">
+                                            <span>Change:</span>
+                                            <span id="changeAmount">GH₵0.00</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="checkout-actions">
+                                        <button type="button" id="clearCartBtn" class="btn btn-outline">Clear Cart</button>
+                                        <button type="button" id="completePaymentBtn" class="btn btn-primary">Proceed to Checkout</button>
+                                    </div>
+
+                                    <div id="paymentStatus" class="payment-status" style="display: none;"></div>
+                                </div>
+                            </aside>
+                        </div>
+                    </div>
+
+                    <!-- Products Page -->
+                    <div id="productsContent" class="content-section">
+                        <div class="section-header">
+                            <div class="search-bar">
+                                <input type="text" id="productSearch" placeholder="Search products..." class="search-input">
+                            </div>
+                            <button id="addProductBtn" class="btn btn-primary">+ Add Product</button>
+                        </div>
+
+                        <div id="productsGrid" class="products-grid">
+                            <!-- Products will be displayed here -->
+                        </div>
+
+                        <!-- Add/Edit Product Modal -->
+                        <div id="productModal" class="modal">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h2 id="productModalTitle">Add Product</h2>
+                                    <button type="button" class="modal-close">&times;</button>
+                                </div>
+                                <form id="productForm" class="form-grid">
+                                    <input type="hidden" id="productId">
+                                    <div class="form-group">
+                                        <label>Product Name *</label>
+                                        <input type="text" id="productName" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Category</label>
+                                        <input type="text" id="productCategory">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Price *</label>
+                                        <input type="number" id="productPrice" step="0.01" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Cost Price</label>
+                                        <input type="number" id="productCostPrice" step="0.01">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Quantity *</label>
+                                        <input type="number" id="productQuantity" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Barcode</label>
+                                        <input type="text" id="productBarcode">
+                                    </div>
+                                    <div class="form-group full">
+                                        <label>Description</label>
+                                        <textarea id="productDescription"></textarea>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Supplier</label>
+                                        <input type="text" id="productSupplier">
+                                    </div>
+                                    <div class="form-actions">
+                                        <button type="button" class="btn btn-outline modal-close-btn">Cancel</button>
+                                        <button type="submit" class="btn btn-primary">Save Product</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Customers Page -->
+                    <div id="customersContent" class="content-section">
+                        <div class="section-header">
+                            <div class="search-bar">
+                                <input type="text" id="customerSearch" placeholder="Search customers..." class="search-input">
+                            </div>
+                            <button id="addNewCustomerBtn" class="btn btn-primary">+ Add Customer</button>
+                        </div>
+
+                        <div class="table-responsive">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Name</th>
+                                        <th>Phone</th>
+                                        <th>Email</th>
+                                        <th>Address</th>
+                                        <th>Loyalty Points</th>
+                                        <th>Total Spent</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="customersTableBody">
+                                    <!-- Customers will be listed here -->
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Add Customer Modal -->
+                        <div id="customerModal" class="modal">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h2>Add Customer</h2>
+                                    <button type="button" class="modal-close">&times;</button>
+                                </div>
+                                <form id="customerForm" class="form-grid">
+                                    <div class="form-group">
+                                        <label>Name *</label>
+                                        <input type="text" id="customerName" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Phone</label>
+                                        <input type="tel" id="customerPhone">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Email</label>
+                                        <input type="email" id="customerEmail">
+                                    </div>
+                                    <div class="form-group full">
+                                        <label>Address</label>
+                                        <input type="text" id="customerAddress">
+                                    </div>
+                                    <div class="form-actions">
+                                        <button type="button" class="btn btn-outline modal-close-btn">Cancel</button>
+                                        <button type="submit" class="btn btn-primary">Add Customer</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Reports Page -->
+                    <div id="reportsContent" class="content-section">
+                        <div class="reports-grid">
+                            <div class="report-card">
+                                <h3>Daily Sales</h3>
+                                <div class="report-content">
+                                    <p class="report-value" id="dailySalesAmount">GH₵0.00</p>
+                                    <p class="report-label">Total Transactions: <span id="dailySalesCount">0</span></p>
+                                </div>
+                            </div>
+
+                            <div class="report-card report-chart-card">
+                                <h3>Sales Trend (Last 7 Days)</h3>
+                                <div class="chart-wrap">
+                                    <canvas id="salesTrendChart" aria-label="Sales trend graph" role="img"></canvas>
+                                </div>
+                            </div>
+
+                            <div class="report-card">
+                                <h3>Top Products</h3>
+                                <div id="topProductsReport" class="report-list">
+                                    <!-- Top products will be listed here -->
+                                </div>
+                            </div>
+
+                            <div class="report-card">
+                                <h3>Low Stock Alert</h3>
+                                <div id="lowStockReport" class="report-list">
+                                    <!-- Low stock items will be listed here -->
+                                </div>
+                            </div>
+
+                            <div class="report-card report-card-full">
+                                <div class="report-card-header">
+                                    <h3>All Transactions</h3>
+                                    <button type="button" id="printTransactionsBtn" class="btn btn-outline">Print Transactions</button>
+                                </div>
+                                <div class="table-responsive">
+                                    <table class="report-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Date</th>
+                                                <th>Total</th>
+                                                <th>Payment Method</th>
+                                                <th>Cashier</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="allTransactionsBody">
+                                            <!-- All transactions will be listed here -->
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Settings Page -->
+                    <div id="settingsContent" class="content-section">
+                        <div class="settings-container">
+                            <div class="settings-panel">
+                                <div class="settings-header">
+                                    <h2>System Settings</h2>
+                                    <p>Manage users, configuration, and system details from one place.</p>
+                                </div>
+
+                                <div class="settings-grid">
+                                    <section class="settings-section">
+                                        <h3>User Management</h3>
+                                        <p class="settings-help">Add, update, and manage staff access levels (admin and manager only).</p>
+                                        <button id="manageUsersBtn" class="btn btn-secondary">Manage Users</button>
+                                    </section>
+
+                                    <section class="settings-section">
+                                        <h3>System Information</h3>
+                                        <div class="settings-info-row">
+                                            <span>System Version</span>
+                                            <strong>1.0.0</strong>
+                                        </div>
+                                        <div class="settings-info-row">
+                                            <span>Database</span>
+                                            <strong>SQLite</strong>
+                                        </div>
+                                        <div class="settings-info-row">
+                                            <span>Environment</span>
+                                            <strong>Production-ready</strong>
+                                        </div>
+                                    </section>
+
+                                    <section class="settings-section">
+                                        <h3>Role Permissions</h3>
+                                        <p class="settings-help">Your current access based on assigned role.</p>
+                                        <p id="rolePermissionsSummary" class="settings-help"></p>
+                                        <div id="rolePermissionsList" class="role-permissions-list"></div>
+                                    </section>
+
+                                    <section class="settings-section settings-section-wide">
+                                        <h3>Help and Support</h3>
+                                        <p class="settings-help">Need help with setup or troubleshooting? Contact your administrator or support team.</p>
+                                    </section>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Receipt Modal -->
+    <div id="receiptModal" class="modal">
+        <div class="modal-content receipt-modal">
+            <div class="modal-header">
+                <h2>Receipt</h2>
+                <button type="button" class="modal-close">&times;</button>
+            </div>
+            <div id="receiptContent" class="receipt-content">
+                <!-- Receipt will be generated here -->
+            </div>
+            <div class="modal-footer">
+                <button type="button" id="printReceiptBtn" class="btn btn-secondary">Print</button>
+                <button type="button" class="btn btn-primary modal-close-btn">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="errorModal" class="modal" aria-hidden="true">
+        <div class="modal-content status-modal">
+            <div class="modal-header">
+                <h2 id="errorModalTitle">Something went wrong</h2>
+                <button type="button" class="modal-close" aria-label="Close error modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p id="errorModalMessage" class="status-message"></p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-primary modal-close-btn">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="promptModal" class="modal" aria-hidden="true">
+        <div class="modal-content status-modal">
+            <div class="modal-header">
+                <h2 id="promptModalTitle">Confirm action</h2>
+                <button type="button" class="modal-close" data-prompt-close aria-label="Close prompt modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p id="promptModalMessage" class="status-message"></p>
+                <input id="promptModalInput" class="form-control" type="text" style="display: none; margin-top: 12px;" />
+            </div>
+            <div class="modal-footer">
+                <button type="button" id="promptCancelBtn" class="btn btn-outline">Cancel</button>
+                <button type="button" id="promptConfirmBtn" class="btn btn-primary">Continue</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="manageUsersModal" class="modal" aria-hidden="true">
+        <div class="modal-content" style="max-width: 860px;">
+            <div class="modal-header">
+                <h2>Manage Users</h2>
+                <button type="button" class="modal-close" aria-label="Close manage users modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="table-responsive" style="margin-bottom: 18px;">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Username</th>
+                                <th>Name</th>
+                                <th>Role</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="manageUsersTableBody"></tbody>
+                    </table>
+                </div>
+
+                <h3 style="margin-bottom: 8px;">Add Staff User</h3>
+                <form id="manageUserForm" class="form-grid">
+                    <div class="form-group">
+                        <label>Username *</label>
+                        <input type="text" id="newUserUsername" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" id="newUserFullName">
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" id="newUserEmail">
+                    </div>
+                    <div class="form-group">
+                        <label>Role *</label>
+                        <select id="newUserRole" required>
+                            <option value="cashier">Cashier</option>
+                            <option value="manager">Manager</option>
+                            <option value="admin">Admin</option>
+                        </select>
+                    </div>
+                    <div class="form-group full">
+                        <label>Password *</label>
+                        <input type="password" id="newUserPassword" minlength="6" required>
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-outline modal-close-btn">Close</button>
+                        <button type="submit" class="btn btn-primary">Create User</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="notificationContainer" class="notification-container" aria-live="polite" aria-atomic="true"></div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

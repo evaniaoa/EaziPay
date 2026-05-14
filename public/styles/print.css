@@ -1,0 +1,28 @@
+@media print {
+  .sidebar,
+  .top-header,
+  .modal-footer,
+  #printReceiptBtn,
+  .landing-container,
+  .login-container {
+    display: none !important;
+  }
+
+  #dashboardPage,
+  .main-content,
+  .pages-container {
+    margin: 0;
+    width: 100%;
+    padding: 0;
+  }
+
+  .receipt-modal,
+  .receipt-modal .modal-content {
+    display: block !important;
+    position: static;
+    width: 100%;
+    max-height: none;
+    border: 0;
+    box-shadow: none;
+  }
+}

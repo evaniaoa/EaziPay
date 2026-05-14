@@ -1,0 +1,186 @@
+@media (max-width: 1024px) {
+  .landing-container {
+    grid-template-columns: 1fr;
+    padding: 0.7rem;
+  }
+
+  .landing-left,
+  .landing-right {
+    padding: 1.4rem;
+  }
+
+  .sidebar {
+    width: 240px;
+  }
+
+  .main-content {
+    margin-left: 240px;
+    width: calc(100% - 240px);
+  }
+
+  #dashboardPage.sidebar-collapsed .main-content {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .pos-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .pos-products-grid {
+    max-height: 48vh;
+  }
+
+  .pos-cart-items-container {
+    max-height: 320px;
+    min-height: 220px;
+  }
+
+  .reports-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .settings-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+
+  #dashboardPage.sidebar-collapsed .sidebar {
+    display: none;
+    transform: none;
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  #dashboardPage {
+    flex-direction: column;
+  }
+
+  .main-content {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .top-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header-left {
+    width: 100%;
+  }
+
+  .header-right {
+    width: 100%;
+    justify-content: space-between;
+    gap: 0.6rem;
+  }
+
+  .pages-container {
+    padding: 0.75rem;
+  }
+
+  .landing-footer-info {
+    grid-template-columns: 1fr;
+  }
+
+  .landing-content,
+  .content-header,
+  .landing-cta,
+  .info-item {
+    text-align: left;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .pos-toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .pos-products-grid {
+    grid-template-columns: repeat(auto-fill, minmax(164px, 1fr));
+  }
+
+  .section-header .btn {
+    min-width: 0;
+  }
+
+  .chart-wrap {
+    height: 220px;
+  }
+
+  .sidebar-footer {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 375px) {
+  .landing-left,
+  .landing-right,
+  .login-card,
+  .sales-cart-section,
+  .checkout-card,
+  .report-card,
+  .settings-panel {
+    padding: 0.8rem;
+  }
+
+  .top-header {
+    padding: 0.8rem;
+  }
+
+  .landing-container {
+    padding: 0.5rem;
+    gap: 0.55rem;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .sidebar-footer .btn-logout {
+    width: auto;
+  }
+
+  .header-left h1 {
+    font-size: 1.65rem;
+  }
+
+  .checkout-actions {
+    flex-direction: column;
+  }
+
+  .pos-cart-item-controls {
+    grid-template-columns: 1fr;
+    align-items: stretch;
+  }
+
+  .pos-cart-items-container {
+    min-height: 210px;
+  }
+
+  .empty-message svg {
+    width: 64px;
+    height: 64px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .pages-container {
+    max-width: 1360px;
+    margin: 0 auto;
+  }
+}
